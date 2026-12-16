@@ -1,0 +1,305 @@
+
+/* GENERAL STYLING */
+
+body {
+    background-color: #F5F0E8;
+    color: #493B34;
+    font-family: Georgia, 'Times New Roman', serif;
+    margin: 0;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background-color: #F5F0E8;
+    padding: 22px 0;
+}
+
+.navbar-brand {
+    color: #493B34;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.nav-link {
+    color: #493B34;
+    margin-left: 20px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.nav-link:hover {
+    color: #A6AA96;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+    background-color: #E8E0D5;
+    padding: 100px 0;
+}
+
+.min-vh-75 {
+    min-height: 55vh;
+}
+
+.eyebrow {
+    color: #8A8275;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-size: clamp(48px, 7vw, 82px);
+    margin-bottom: 25px;
+    color: #493B34;
+}
+
+.hero-title span {
+    color: #A6AA96;
+    font-style: italic;
+}
+
+.hero-description {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 620px;
+    color: #665B53;
+}
+
+/* BUTTONS */
+
+.custom-button {
+    background-color: #493B34;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 2px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.custom-button:hover {
+    background-color: #A6AA96;
+    color: white;
+}
+
+.secondary-link {
+    color: #493B34;
+    margin-left: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+/* INTRODUCTION CARDS */
+
+.intro-section {
+    padding: 90px 0;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading h2,
+.featured-section h2 {
+    font-size: 38px;
+}
+
+.info-card {
+    background-color: #FBF9F5;
+    padding: 35px;
+    height: 100%;
+    border: 1px solid #E5DDD2;
+}
+
+.info-card h3 {
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.info-card p {
+    font-family: Arial, sans-serif;
+    color: #71675F;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* FEATURED SECTION */
+
+.featured-section {
+    background-color: #E8E0D5;
+    padding: 90px 0;
+}
+
+.featured-section p:not(.eyebrow) {
+    font-family: Arial, sans-serif;
+    color: #665B53;
+    line-height: 1.9;
+}
+
+.text-link {
+    color: #493B34;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.quote-card {
+    background-color: #FBF9F5;
+    padding: 45px 30px;
+    border: 1px solid #D8CFC3;
+}
+
+.quote-card p {
+    font-size: 19px;
+    font-style: italic;
+}
+
+/* FOOTER */
+
+.site-footer {
+    background-color: #493B34;
+    color: #F5F0E8;
+    padding: 25px 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 70px 0;
+    }
+
+    .intro-section,
+    .featured-section {
+        padding: 60px 0;
+    }
+
+    .secondary-link {
+        display: inline-block;
+        margin: 20px 0 0;
+    }
+}
+
+/* ABOUT ME PAGE */
+
+.about-text {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 2;
+    color: #665B53;
+    margin-bottom: 20px;
+}
+
+.about-quote {
+    background-color: #FBF9F5;
+    border: 1px solid #D8CFC3;
+    padding: 55px 35px;
+    text-align: center;
+}
+
+.about-quote p {
+    font-size: 22px;
+    font-style: italic;
+    line-height: 1.8;
+    color: #493B34;
+}
+
+/* RESUME PAGE */
+
+.resume-header {
+    background-color: #E8E0D5;
+    padding: 75px 0;
+}
+
+.resume-header h1 {
+    font-size: 58px;
+    color: #493B34;
+}
+
+.resume-subtitle {
+    font-family: Arial, sans-serif;
+    color: #71675F;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.resume-section {
+    padding: 75px 0;
+    background-color: #FBF9F5;
+}
+
+.resume-category {
+    margin-bottom: 45px;
+}
+
+.resume-category h2 {
+    font-size: 25px;
+    color: #493B34;
+    border-bottom: 1px solid #C8BCAF;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+.resume-entry {
+    margin-bottom: 30px;
+}
+
+.resume-entry h3 {
+    font-size: 19px;
+    color: #493B34;
+    margin-bottom: 5px;
+}
+
+.resume-meta {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #A6AA96;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.resume-entry p:not(.resume-meta),
+.resume-entry li,
+.resume-category p,
+.resume-category li {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #71675F;
+    line-height: 1.9;
+}
+
+.resume-sidebar {
+    background-color: #F0EAE1;
+    padding: 30px;
+}
+
+.resume-sidebar .resume-category {
+    margin-bottom: 35px;
+}
+
+.resume-sidebar .resume-category:last-child {
+    margin-bottom: 0;
+}
+.profile-photo {
+    width: 380px;
+    height: 450px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #d8c7b5;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}

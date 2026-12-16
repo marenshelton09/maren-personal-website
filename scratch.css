@@ -1,0 +1,319 @@
+
+/* GENERAL PAGE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #F5F0E8;
+    color: #493B34;
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.8;
+}
+
+/* HEADER */
+
+.scratch-header {
+    background-color: #E8E0D5;
+    text-align: center;
+    padding: 75px 20px 45px;
+}
+
+.small-heading {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #8A8275;
+    font-weight: bold;
+}
+
+.scratch-header h1 {
+    font-size: 60px;
+    margin: 20px 0;
+}
+
+.scratch-header h1 span {
+    color: #A6AA96;
+    font-style: italic;
+}
+
+.header-description {
+    max-width: 600px;
+    margin: 0 auto 35px;
+    color: #71675F;
+}
+
+/* NAVIGATION */
+
+.scratch-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.scratch-nav a {
+    color: #493B34;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.scratch-nav a:hover {
+    color: #A6AA96;
+}
+
+/* CONTENT CONTAINERS */
+
+.content-container {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.intro-box,
+.list-box {
+    flex: 1;
+}
+
+.intro-box h2,
+.list-box h2,
+.technique-section h2,
+.inspiration-section h2,
+.video-section h2,
+.tableau-section h2 {
+    font-size: 36px;
+    margin-top: 10px;
+}
+
+.intro-box p,
+.list-box p,
+.technique-section > p,
+.inspiration-section > p,
+.video-section > p,
+.tableau-section > p {
+    color: #71675F;
+}
+
+/* IMAGES */
+
+.image-box {
+    flex: 1;
+}
+
+.image-box img {
+    width: 100%;
+    max-height: 390px;
+    object-fit: cover;
+    display: block;
+}
+
+.image-caption {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #8A8275;
+    text-align: center;
+    margin-top: 12px;
+}
+
+/* TECHNIQUES */
+
+.technique-section {
+    background-color: #E8E0D5;
+    text-align: center;
+    padding: 75px 30px;
+}
+
+.technique-section > p:not(.small-heading) {
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+.technique-grid {
+    max-width: 1100px;
+    margin: 40px auto 0;
+    display: flex;
+    gap: 25px;
+}
+
+.technique-card {
+    flex: 1;
+    background-color: #FBF9F5;
+    padding: 30px;
+    border: 1px solid #D8CFC3;
+    text-align: left;
+}
+
+.technique-card h3 {
+    font-size: 21px;
+}
+
+.technique-card p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #71675F;
+}
+
+/* NESTED LIST */
+
+.list-box ol {
+    padding-left: 25px;
+}
+
+.list-box ol > li {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.list-box ul {
+    font-weight: normal;
+    color: #71675F;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* INSPIRATION */
+
+.inspiration-section {
+    background-color: #E8E0D5;
+    text-align: center;
+    padding: 75px 30px;
+}
+
+.inspiration-section > p:not(.small-heading) {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.inspiration-grid {
+    max-width: 1000px;
+    margin: 40px auto;
+    display: flex;
+    gap: 25px;
+}
+
+.inspiration-card {
+    flex: 1;
+    padding: 30px;
+    background-color: #FBF9F5;
+    border: 1px solid #D8CFC3;
+}
+
+.inspiration-card p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #71675F;
+}
+
+.back-to-top {
+    color: #493B34;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+/* VIDEO */
+
+.video-section {
+    padding: 75px 25px;
+    text-align: center;
+}
+
+.video-section > p:not(.small-heading) {
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.video-container {
+    max-width: 800px;
+    margin: 35px auto;
+    position: relative;
+    aspect-ratio: 16 / 9;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* TABLEAU */
+
+.tableau-section {
+    background-color: #E8E0D5;
+    text-align: center;
+    padding: 75px 25px;
+}
+
+.tableau-section > p:not(.small-heading) {
+    max-width: 750px;
+    margin: 0 auto 30px;
+}
+
+.tableau-container {
+    max-width: 1100px;
+    height: 650px;
+    margin: 35px auto;
+    background-color: #FBF9F5;
+    border: 1px solid #D8CFC3;
+}
+
+.tableau-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* FOOTER */
+
+.scratch-footer {
+    background-color: #493B34;
+    color: #F5F0E8;
+    text-align: center;
+    padding: 30px 20px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.scratch-footer a {
+    color: #D8CFC3;
+    text-decoration: none;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .scratch-header h1 {
+        font-size: 42px;
+    }
+
+    .content-container {
+        flex-direction: column;
+        margin: 45px auto;
+    }
+
+    .technique-grid,
+    .inspiration-grid {
+        flex-direction: column;
+    }
+
+    .scratch-nav {
+        gap: 15px;
+    }
+
+    .tableau-container {
+        height: 500px;
+    }
+}

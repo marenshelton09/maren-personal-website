@@ -1,0 +1,511 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nail Design Studio | Maren</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #F5F0E8;
+    color: #493B34;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+header {
+    background: #E8E0D5;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header a {
+    color: #493B34;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 15px 0 5px;
+}
+
+header h1 span {
+    color: #A6AA96;
+    font-style: italic;
+}
+
+header p {
+    color: #71675F;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+main {
+    max-width: 1050px;
+    margin: 55px auto;
+    padding: 0 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.intro h2 {
+    font-size: 32px;
+}
+
+.intro p {
+    font-family: Arial, sans-serif;
+    color: #71675F;
+}
+
+.studio {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.panel {
+    background: #FBF9F5;
+    padding: 30px;
+    border: 1px solid #D8CFC3;
+}
+
+.panel h2 {
+    font-size: 25px;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin: 22px 0 8px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+select {
+    width: 100%;
+    padding: 13px;
+    background: white;
+    border: 1px solid #C8BCAF;
+    color: #493B34;
+    font-size: 14px;
+}
+
+button {
+    border: none;
+    padding: 14px 20px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.generate-button {
+    width: 100%;
+    background: #493B34;
+    color: white;
+    margin-top: 28px;
+}
+
+.generate-button:hover {
+    background: #A6AA96;
+}
+
+.copy-button {
+    background: #E8E0D5;
+    color: #493B34;
+    margin-top: 15px;
+}
+
+.copy-button:hover {
+    background: #D8CFC3;
+}
+
+.result {
+    min-height: 300px;
+    background: #E8E0D5;
+    padding: 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.result-label {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #8A8275;
+}
+
+#designName {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+#designDescription {
+    font-family: Arial, sans-serif;
+    line-height: 1.9;
+    font-size: 14px;
+    color: #665B53;
+}
+
+.design-details {
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.color-display {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.swatch {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 2px solid white;
+    box-shadow: 0 1px 5px #0002;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #493B34;
+    color: #F5F0E8;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+footer a {
+    color: #D8CFC3;
+    text-decoration: none;
+}
+
+@media (max-width: 700px) {
+    .studio {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">← BACK TO MAREN'S WEBSITE</a>
+    <h1>Nail Design <span>Studio</span></h1>
+    <p>YOUR IDEAS. YOUR STYLE. YOUR DESIGN.</p>
+</header>
+
+<main>
+
+    <div class="intro">
+        <h2>Create Your Own Nail Concept</h2>
+        <p>
+            Experiment with different shapes, lengths, colors,
+            and aesthetics to discover your next nail design.
+        </p>
+    </div>
+
+    <div class="studio">
+
+        <!-- DESIGN CUSTOMIZATION -->
+        <section class="panel">
+            <h2>Customize Your Set</h2>
+
+            <label for="shape">Nail Shape</label>
+            <select id="shape">
+                <option value="Almond">Almond</option>
+                <option value="Coffin">Coffin</option>
+                <option value="Square">Square</option>
+                <option value="Oval">Oval</option>
+                <option value="Stiletto">Stiletto</option>
+            </select>
+
+            <label for="length">Nail Length</label>
+            <select id="length">
+                <option value="Short">Short</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="Long">Long</option>
+                <option value="Extra Long">Extra Long</option>
+            </select>
+
+            <label for="palette">Color Palette</label>
+            <select id="palette">
+                <option value="Soft Neutrals">Soft Neutrals</option>
+                <option value="Romantic Pinks">Romantic Pinks</option>
+                <option value="Earthy Tones">Earthy Tones</option>
+                <option value="Classic Red">Classic Red</option>
+                <option value="Cool Blues">Cool Blues</option>
+                <option value="Black and White">Black and White</option>
+                <option value="Pastel Dreams">Pastel Dreams</option>
+            </select>
+
+            <label for="style">Design Aesthetic</label>
+            <select id="style">
+                <option value="Minimalist">Minimalist</option>
+                <option value="Romantic">Romantic</option>
+                <option value="French Tips">French Tips</option>
+                <option value="Coquette">Coquette</option>
+                <option value="Modern Abstract">Modern Abstract</option>
+                <option value="Luxury">Luxury</option>
+                <option value="Floral">Floral</option>
+            </select>
+
+            <button class="generate-button" onclick="generateDesign()">
+                Generate My Nail Design
+            </button>
+        </section>
+
+        <!-- DESIGN RESULT -->
+        <section class="panel">
+            <h2>Your Design Concept</h2>
+
+            <div class="result">
+
+                <p class="result-label">YOUR CUSTOM CREATION</p>
+
+                <h3 id="designName">
+                    Your design starts here.
+                </h3>
+
+                <div class="color-display" id="swatches"></div>
+
+                <p id="designDescription">
+                    Choose your preferences and click the
+                    generate button to create a custom design.
+                </p>
+
+                <div class="design-details" id="designDetails">
+                    Your design details will appear here.
+                </div>
+
+            </div>
+
+            <button class="copy-button" onclick="copyDesign()">
+                Copy My Design Concept
+            </button>
+
+            <p id="copyMessage" aria-live="polite"
+               style="font-family: Arial; font-size: 12px;">
+            </p>
+
+        </section>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>Created by Maren | Nail Design Studio 2026</p>
+    <a href="index.html">Return to Homepage</a>
+</footer>
+
+<script>
+
+// Color palettes
+const palettes = {
+    "Soft Neutrals": {
+        colors: ["#E9D8C8", "#C8AA91", "#F5F0E8"],
+        names: "cream, beige, and soft nude"
+    },
+
+    "Romantic Pinks": {
+        colors: ["#E7B9C3", "#F4DDE2", "#B77D8D"],
+        names: "blush pink, rose, and dusty pink"
+    },
+
+    "Earthy Tones": {
+        colors: ["#A68B72", "#D0B89F", "#6E5948"],
+        names: "taupe, caramel, and warm brown"
+    },
+
+    "Classic Red": {
+        colors: ["#8F1D2C", "#C64A52", "#F4D7D3"],
+        names: "deep red, cherry, and soft blush"
+    },
+
+    "Cool Blues": {
+        colors: ["#A8BED0", "#D9E4EC", "#607F9A"],
+        names: "powder blue, icy blue, and slate"
+    },
+
+    "Black and White": {
+        colors: ["#252525", "#FFFFFF", "#B7B7B7"],
+        names: "black, white, and silver"
+    },
+
+    "Pastel Dreams": {
+        colors: ["#D9C5E8", "#B8D8D1", "#F3D4D8"],
+        names: "lavender, mint, and pastel pink"
+    }
+};
+
+// Design descriptions
+const designIdeas = {
+    "Minimalist": [
+        "delicate line work and understated accents",
+        "subtle geometric details and negative space",
+        "simple accents with a clean, polished finish"
+    ],
+
+    "Romantic": [
+        "soft gradients and delicate heart details",
+        "subtle shimmer and elegant decorative accents",
+        "delicate details inspired by romantic aesthetics"
+    ],
+
+    "French Tips": [
+        "a modern French manicure with customized tips",
+        "fine French lines and subtle accent details",
+        "a contemporary twist on the classic French manicure"
+    ],
+
+    "Coquette": [
+        "tiny bows, delicate details, and soft accents",
+        "feminine ribbon details and subtle pearl effects",
+        "romantic bow accents and delicate embellishments"
+    ],
+
+    "Modern Abstract": [
+        "organic shapes and contemporary patterns",
+        "asymmetrical details and abstract line work",
+        "modern patterns with unexpected design elements"
+    ],
+
+    "Luxury": [
+        "metallic accents and sophisticated detailing",
+        "subtle chrome effects and elegant embellishments",
+        "refined details with a high-shine finish"
+    ],
+
+    "Floral": [
+        "hand-painted flowers and delicate botanical details",
+        "small floral accents and soft decorative patterns",
+        "inspired botanical designs and delicate petals"
+    ]
+};
+
+// Keeps track of the generated design
+let currentDesign = "";
+
+// Random selection function
+function chooseRandom(items) {
+    return items[Math.floor(Math.random() * items.length)];
+}
+
+// Generate a custom design
+function generateDesign() {
+
+    const shape = document.getElementById("shape").value;
+    const length = document.getElementById("length").value;
+    const palette = document.getElementById("palette").value;
+    const style = document.getElementById("style").value;
+
+    const selectedPalette = palettes[palette];
+    const selectedIdea = chooseRandom(designIdeas[style]);
+
+    const nameOptions = {
+        "Minimalist": ["Quiet Luxury", "Simply Chic", "Modern Muse"],
+        "Romantic": ["Rose Garden", "Blushing Romance", "Soft Elegance"],
+        "French Tips": ["French Revival", "Classic Reimagined", "The Modern French"],
+        "Coquette": ["Pretty in Pink", "Ribbon Dreams", "Sweet Details"],
+        "Modern Abstract": ["Art in Motion", "Modern Muse", "Abstract Expression"],
+        "Luxury": ["The Luxe Edit", "Golden Hour", "Timeless Elegance"],
+        "Floral": ["Petal Perfection", "The Garden Edit", "Bloom Theory"]
+    };
+
+    const name = chooseRandom(nameOptions[style]);
+
+    const description =
+        "A " + style.toLowerCase() +
+        " nail design featuring " + selectedIdea +
+        ". The color palette combines " + selectedPalette.names +
+        " for a coordinated and polished finish.";
+
+    document.getElementById("designName").textContent = name;
+
+    document.getElementById("designDescription").textContent =
+        description;
+
+    document.getElementById("designDetails").innerHTML =
+        "<strong>Shape:</strong> " + shape +
+        "<br><strong>Length:</strong> " + length +
+        "<br><strong>Palette:</strong> " + palette +
+        "<br><strong>Aesthetic:</strong> " + style;
+
+    // Display selected colors
+    const swatches = document.getElementById("swatches");
+
+    swatches.innerHTML = "";
+
+    selectedPalette.colors.forEach(function(color) {
+
+        const circle = document.createElement("div");
+
+        circle.className = "swatch";
+        circle.style.backgroundColor = color;
+        circle.title = color;
+
+        swatches.appendChild(circle);
+
+    });
+
+    // Store the complete design for copying
+    currentDesign =
+        name + "\n\n" +
+        description + "\n\n" +
+        "Shape: " + shape + "\n" +
+        "Length: " + length + "\n" +
+        "Color Palette: " + palette + "\n" +
+        "Aesthetic: " + style;
+
+    document.getElementById("copyMessage").textContent = "";
+}
+
+// Copy the design description
+async function copyDesign() {
+
+    if (!currentDesign) {
+        document.getElementById("copyMessage").textContent =
+            "Please generate a design first.";
+        return;
+    }
+
+    try {
+        await navigator.clipboard.writeText(currentDesign);
+
+        document.getElementById("copyMessage").textContent =
+            "Your design concept has been copied!";
+
+    } catch (error) {
+
+        document.getElementById("copyMessage").textContent =
+            "Copy unavailable in this browser. You can select and copy the design manually.";
+
+    }
+}
+
+</script>
+
+</body>
+</html>
